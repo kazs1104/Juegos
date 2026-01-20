@@ -18,6 +18,17 @@ Luego abre <http://127.0.0.1:5173/index.html> en tu navegador.
 
 En este entorno los archivos viven en `/workspace/Juegos`. En tu PC tendrás estos archivos cuando descargues o clones el repositorio.
 
+## Lenguaje del proyecto
+
+- **HTML**, **CSS** y **JavaScript** (se ejecuta en el navegador).
+
+## Cómo clonarlo en tu PC
+
+```bash
+git clone <URL_DEL_REPOSITORIO>
+cd Juegos
+```
+
 ## Controles
 
 - **WASD** o **flechas** para moverte.
